@@ -103,4 +103,15 @@ Change the number to set how long cached data is kept.
 <img width="931" height="344" alt="image" src="https://github.com/user-attachments/assets/657e7fde-b987-439f-9b73-4cfcd6234c10" />
 
 ### Create product and order (transaction)
+<img width="567" height="302" alt="image" src="https://github.com/user-attachments/assets/ac800a71-2b28-479f-9f0b-55bc5e732719" />
+
+
+### Rollback test
+<img width="923" height="356" alt="image" src="https://github.com/user-attachments/assets/28929069-ef26-4c2b-b5f9-a413c0a5ba2c" />
+
+### Cache hit and miss
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/7e562f57-296a-430e-b61e-a602100bf860" />
+
+
+
 
