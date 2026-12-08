@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/Controllers/">
+    <File Path="OrdersController.cs" />
+    <File Path="ProductsController.cs" />
+  </Folder>
+  <Folder Name="/Data/">
+    <File Path="OrderRepository.cs" />
+    <File Path="ProductRepository.cs" />
+  </Folder>
+  <Folder Name="/Models/">
+    <File Path="OrderModels.cs" />
+    <File Path="Product.cs" />
+  </Folder>
+  <Folder Name="/Services/">
+    <File Path="CacheService.cs" />
+  </Folder>
+  <Project Path="DataServiceApp.csproj" />
+</Solution>

@@ -1,0 +1,28 @@
+@host = https://localhost:7250
+
+### Get all products
+GET {{host}}/api/products
+
+### Filter by category
+GET {{host}}/api/products?category=Stationery
+
+### Get one product
+GET {{host}}/api/products/1
+
+### Create a product
+POST {{host}}/api/products
+Content-Type: application/json
+
+{ "name": "USB Cable", "category": "Electronics", "price": 199, "stock": 100 }
+
+### Place an order (transaction)
+POST {{host}}/api/orders
+Content-Type: application/json
+
+{ "customerName": "Anshika", "items": [ { "productId": 1, "quantity": 2 }, { "productId": 3, "quantity": 5 } ] }
+
+### Rollback demo: should return 400 and save nothing
+POST {{host}}/api/orders
+Content-Type: application/json
+
+{ "customerName": "Test", "items": [ { "productId": 3, "quantity": 1 }, { "productId": 1, "quantity": 9999 } ] }
