@@ -100,6 +100,7 @@ Change the number to set how long cached data is kept.
 
 ## Screenshots
 ### Products list (disconnected DataSet read)
-![image](https://github.com/user-attachments/assets/...)
+<img width="931" height="344" alt="image" src="https://github.com/user-attachments/assets/657e7fde-b987-439f-9b73-4cfcd6234c10" />
+
 ### Create product and order (transaction)
 
